@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Inner Game</title>
+    <link>https://bel9777.github.io/inner-game-audio/</link>
+    <language>en-us</language>
+    <description>Personal audio: Speak It (repeat-aloud practice) and Sleep (wind-down, or all night). Confidence, big vision, calm under pressure, and quiet leadership.</description>
+    <itunes:author>Inner Game of Leadership</itunes:author>
+    <itunes:summary>Personal audio program. Not a public show.</itunes:summary>
+    <itunes:image href="https://bel9777.github.io/inner-game-audio/cover.jpg"/>
+    <itunes:category text="Education"><itunes:category text="Self-Improvement"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Speak It (v5)</title>
+      <description>Hear each line, then say it out loud in the pause. Each round is about ten minutes: arrive, confidence, two life scenes with a picture-it rehearsal, one skill, and the close. Play one or two rounds for a drive. Eyes on the road.</description>
+      <guid isPermaLink="false">speak-it-5170a438ae.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 11:31:43 GMT</pubDate>
+      <enclosure url="https://bel9777.github.io/inner-game-audio/audio/speak-it-5170a438ae.mp3" length="89557081" type="audio/mpeg"/>
+      <itunes:duration>4:08:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sleep: wind-down (v2)</title>
+      <description>About fifteen minutes: settle, calm success images as you drift, today&#x27;s best moment, the farm at night, then silence. The research favors this one for sleep quality.</description>
+      <guid isPermaLink="false">sleep-wind-b6dd3e0762.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 11:51:05 GMT</pubDate>
+      <enclosure url="https://bel9777.github.io/inner-game-audio/audio/sleep-wind-b6dd3e0762.mp3" length="6069633" type="audio/mpeg"/>
+      <itunes:duration>0:16:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sleep: all night (v4)</title>
+      <description>The wind-down, then one very quiet line every minute or two under low brown noise, to the four-hour mark. Play at low volume.</description>
+      <guid isPermaLink="false">sleep-8ad7ba3215.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 11:44:46 GMT</pubDate>
+      <enclosure url="https://bel9777.github.io/inner-game-audio/audio/sleep-8ad7ba3215.mp3" length="86400609" type="audio/mpeg"/>
+      <itunes:duration>4:00:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
